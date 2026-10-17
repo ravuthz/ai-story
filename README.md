@@ -1,5 +1,7 @@
 # AI Story Studio
 
+For the product contract, see [PRD](docs/PRD.md). For a quick codebase orientation for AI agents, see [Agent Handoff](docs/AGENT_HANDOFF.md).
+
 Generate thousands of unique, narrated motion-video stories with Khmer (or English) narration.
 
 **Categories:** horror-story · love-story · motivation · philosophy · quotes · folklore · kid-story.
