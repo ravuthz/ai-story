@@ -10,7 +10,7 @@
   "dependencies": {
     "@gradio/client": "^2.7.1",
     "@modelcontextprotocol/sdk": "^1.32.1",
-    "msedge-tts": "^2.0.9",
+    "msedge-tts": "^2.1.1",
     "zod": "^4.6.5"
   },
   "devDependencies": {
